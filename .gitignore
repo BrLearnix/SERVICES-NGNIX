@@ -1,0 +1,4 @@
+# MySQL runtime files
+mysql/
+proxysql/
+nginx/
